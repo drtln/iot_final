@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVECW IoT Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>🌐 IoT Monitoring Dashboard</h1>
+    <h3>Shri Vishnu Engineering College for Women</h3>
+    <p>Bhimavaram</p>
+</header>
+
+<div class="cards">
+
+    <div class="card">
+        <h2>🌡 Temperature</h2>
+        <h1 id="temp">30 °C</h1>
+    </div>
+
+    <div class="card">
+        <h2>💧 Humidity</h2>
+        <h1 id="hum">65 %</h1>
+    </div>
+
+</div>
+
+<div class="graph">
+
+<h2>Temperature</h2>
+
+<canvas id="tempChart"></canvas>
+
+</div>
+
+<div class="graph">
+
+<h2>Humidity</h2>
+
+<canvas id="humChart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
